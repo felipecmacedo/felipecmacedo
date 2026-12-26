@@ -1,6 +1,6 @@
 # Olá, eu sou o Felipe Cimardi Macedo! 😉
 
-Desenvolvedor C#, SQL Server, Docker
+Desenvolvedor C#, SQL Server
 
 <!-- Aprendiz na linguagem C# -->
 
