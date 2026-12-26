@@ -1,6 +1,6 @@
 # Olá, eu sou o Felipe Cimardi Macedo! 😉
 
-Desenvolvedor C#, SQL Server
+Desenvolvedor .NET, SQL Server
 
 <!-- Aprendiz na linguagem C# -->
 
